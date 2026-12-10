@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "editorial-research-team"
+version = "0.1.0"
+description = "A LangGraph capstone: planner, parallel researchers, writer, reviewer, human approval and idempotent publishing"
+requires-python = ">=3.10"
+dependencies = [
+    "langgraph>=1.0",
+    "langgraph-checkpoint-sqlite>=3.0",
+    "langchain-anthropic>=1.0",
+    "pydantic>=2.0",
+    "typing_extensions",
+]
+
+[tool.setuptools]
+packages = ["editorial_team"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]

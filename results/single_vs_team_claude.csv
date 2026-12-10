@@ -1,0 +1,5 @@
+question,single_agent,team,single_agent_tokens,team_tokens,single_agent_problem
+How do LangGraph agents recover from failures?,failed,passed,1422,6178,validated source not cited: S5
+How do agents delegate work to parallel workers?,failed,passed,1332,5931,validated source not cited: S5
+How should a human approve what an agent publishes?,passed,passed,1138,4256,
+How do you stop an agent loop from running forever?,failed,passed,1156,5516,validated source not cited: S1

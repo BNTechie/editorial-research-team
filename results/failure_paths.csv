@@ -1,0 +1,7 @@
+scenario,final_status,drafts,worker_calls,what_the_run_reports
+One researcher fails,awaiting_approval,1,6,"incomplete=['t2'], and the draft has a Gaps section"
+All researchers fail,failed,0,4,no validated evidence
+A result arrives twice,awaiting_approval,1,7,"t1 counted once, duplicates=1"
+First draft has no citations,awaiting_approval,2,8,"reviewer rejected v1, v2 passed"
+Every draft has no citations,failed,3,10,revision budget exhausted
+Gate told to skip approval,failed,1,6,unsupported route: 'publish'

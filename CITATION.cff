@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this project, please cite it as below."
+title: "Editorial research team: a LangGraph capstone"
+type: software
+authors:
+  - given-names: "Nivedita"
+    family-names: "Bhadra"
+date-released: "2026-12-10"
+version: "0.1.0"
+license: MIT
+repository-code: "https://github.com/BNTechie/editorial-research-team"
+keywords:
+  - langgraph
+  - agents
+  - human-in-the-loop
+  - research workflows
